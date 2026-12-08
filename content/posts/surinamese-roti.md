@@ -37,6 +37,12 @@ This curry is all about building layers of flavor with the aromatic roti spice b
 8. Nestle the hard-boiled eggs into the curry for the last 5 minutes and let them steep in the sauce to absorb the flavors.
 9. Taste and adjust seasoning. The curry should be thick and saucy—add water if needed.
 
+**Pressure cooker version:** Do steps 1-5 using the sauté function. Use only 350 milliliters (about 1½ cups) of water or stock, because almost none evaporates under pressure. Scrape the bottom well so nothing sticks and triggers a burn warning.
+
+1. Cook the beans alone at high pressure for 2 minutes, then quick release.
+2. Stir in the potatoes, cook at high pressure for another 4 minutes, then quick release. The beans should be very soft and the potatoes tender but whole. If the potatoes are still firm, simmer them on sauté for a few minutes rather than going back to pressure.
+3. Switch to sauté and simmer uncovered for 5 minutes with the eggs nestled in, to thicken the sauce. Don't put the eggs in under pressure, or they turn rubbery.
+
 **To serve:** Warm the roti or paratha according to package directions. Place a generous portion of the curry on each flatbread, add an egg, and wrap. Alternatively, serve the curry and eggs on a plate with the flatbread on the side for tearing and dipping.
 
 ## Roti Spice (Masala)
