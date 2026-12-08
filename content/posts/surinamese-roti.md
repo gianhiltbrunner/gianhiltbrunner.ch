@@ -25,17 +25,23 @@ This Surinamese roti is a beloved weeknight staple in the Netherlands, where my 
 **For serving:**
 - 4-6 store-bought roti or paratha flatbreads
 
-This curry is all about building layers of flavor with the aromatic roti spice blend. The potatoes break down slightly during cooking, creating a naturally thick, creamy sauce that clings to the green beans.
+This curry is all about building layers of flavor with the aromatic roti spice blend. The green beans get a head start so they turn properly soft, while the potatoes go in later so they end up tender but still hold their shape. The starch they release thickens the sauce so it clings to the beans.
 
 1. Heat the oil in a large pot. Sweat the onions until soft and translucent.
 2. Add the garlic and cook until fragrant.
 3. Stir in the roti spice and toast briefly to bloom the aromatics.
 4. Add the canned tomatoes and cook for 2-3 minutes, breaking them up with a spoon.
 5. Add the green beans and coat with the spice mixture.
-6. Pour in the water or stock and season with salt. Bring to a boil, then reduce to a gentle simmer and cover.
-7. Once the beans have softened a bit, add the potatoes and continue cooking, covered, until the potatoes are tender and breaking down and the beans are very soft.
-8. Nestle the hard-boiled eggs into the curry and let them steep in the sauce to absorb the flavors.
+6. Pour in the water or stock and season with salt. Bring to a boil, then reduce to a gentle simmer and cover. Simmer the beans on their own for 15 minutes; they should be starting to soften but still have some bite.
+7. Add the potatoes, return to a simmer, and cook covered for another 15-20 minutes. Start checking at 15 minutes: a knife should slide into the potatoes easily, but they shouldn't fall apart, and the beans should be very soft. The tomatoes' acidity slows the potatoes down a little, so give them a few more minutes if needed.
+8. Nestle the hard-boiled eggs into the curry for the last 5 minutes and let them steep in the sauce to absorb the flavors.
 9. Taste and adjust seasoning. The curry should be thick and saucy—add water if needed.
+
+**Pressure cooker version:** Do steps 1-5 using the sauté function. Use only 350 milliliters (about 1½ cups) of water or stock, because almost none evaporates under pressure. Scrape the bottom well so nothing sticks and triggers a burn warning.
+
+1. Cook the beans alone at high pressure for 2 minutes, then quick release.
+2. Stir in the potatoes, cook at high pressure for another 4 minutes, then quick release. The beans should be very soft and the potatoes tender but whole. If the potatoes are still firm, simmer them on sauté for a few minutes rather than going back to pressure.
+3. Switch to sauté and simmer uncovered for 5 minutes with the eggs nestled in, to thicken the sauce. Don't put the eggs in under pressure, or they turn rubbery.
 
 **To serve:** Warm the roti or paratha according to package directions. Place a generous portion of the curry on each flatbread, add an egg, and wrap. Alternatively, serve the curry and eggs on a plate with the flatbread on the side for tearing and dipping.
 
