@@ -44,29 +44,8 @@ Makes 1 cup (250 milliliters)
 
 The blend is light and fluffy, so spoons hold less than you'd expect: a level tablespoon is about 1.5 grams, a heaped tablespoon about 2-2.5 grams, and a heaped teaspoon about 1 gram.
 
-## Label Text
-
-For the gift bags, in German and Dutch.
-
-### Deutsch
-
-> **Zutaten:** Weisser Tee China White Moonlight\* (83 %), Lindenblüten\* (10 %), Rosenblüten\* (5 %), Vanille Bourbon\* (2 %)
-> \*aus biologischem Anbau
->
-> **Zubereitung:** ca. 5 g (2 gehäufte EL) pro Tasse (250 ml) mit 85 °C heissem Wasser übergiessen, 4–5 Min. ziehen lassen. 2–3× aufgiessbar.
-> Vor Gebrauch schütteln. Trocken und dunkel lagern.
-
-### Nederlands
-
-> **Ingrediënten:** witte thee China White Moonlight\* (83%), lindebloesem\* (10%), rozenblaadjes\* (5%), bourbonvanille\* (2%)
-> \*biologisch
->
-> **Bereiding:** ca. 5 g (2 volle eetlepels) per kop (250 ml), water van 85 °C, 4–5 min laten trekken. 2–3× op te schenken.
-> Voor gebruik schudden. Droog en donker bewaren.
-
 ## Notes
 
-- **Mould risk**: 96% ethanol contains only about 0.9 milliliters of water in 22 milliliters, adding about 0.35% moisture, and most of it evaporates. Just make sure the tea is fully dry before packing.
 - **Too light?** Brew with 6 grams or for 5-6 minutes before changing the blend.
 - **Left for a second round**: 250 grams white tea, 5 grams vanilla, about 28 milliliters ethanol, 70 grams linden, and 35 grams rose.
 - **Double batch (600 grams)**: 500 grams tea, 60 grams linden, 30 grams rose, 10 grams vanilla, 45 milliliters ethanol.
