@@ -21,7 +21,7 @@ Makes 300 grams (15 bags of 20 grams, about 4 cups each)
 - 5 grams Bourbon vanilla powder, organic (2%)
 - 22 milliliters (about 1½ tablespoons) Ethanolum 96% potabile, undiluted (evaporates)
 
-You'll also need a small jar for the slurry, a large zip bag or bowl, baking trays lined with baking paper, a kitchen scale, gift bags (9.5 × 16 cm, about 20 grams each), and an airtight jar for the rest.
+You'll also need a small jar for the slurry, a large zip bag or bowl, baking trays lined with baking paper, and a kitchen scale.
 
 1. **Mix the slurry**: Stir the vanilla powder into the ethanol until smooth and runny. Use it right away, or let it sit 15-30 minutes for a slightly more even flavor.
 2. **Weigh first (optional)**: Weigh the tray with the white tea and vanilla before the ethanol goes on (about 255 grams plus the tray). This lets you check later that everything has evaporated.
@@ -29,7 +29,6 @@ You'll also need a small jar for the slurry, a large zip bag or bowl, baking tra
 4. **Dry**: Spread the tea 1-2 cm thick on the lined trays at room temperature (about 23 °C), stirring every 30 minutes. It's surface dry after 30-60 minutes and stops smelling of alcohol after 1-2 hours. Allow 3 hours to be safe.
 5. **Check it's done**: The tea should feel crisp, have no alcohol smell, and weigh within 1-2 grams of the starting weight. 22 milliliters of ethanol weighs about 17 grams, so that's what you're waiting to lose.
 6. **Fold in the flowers**: Add the linden and rose to the dry tea and fold gently by hand so the petals don't crumble.
-7. **Pack**: Fill each bag loosely with about 20 grams, leaving about 3 cm at the top. Put the rest in an airtight jar. Store dry and dark, away from the kettle and kitchen steam.
 
 ## Brewing
 
@@ -43,9 +42,3 @@ Makes 1 cup (250 milliliters)
 3. Re-steep 2-3 times, adding 30-60 seconds each time.
 
 The blend is light and fluffy, so spoons hold less than you'd expect: a level tablespoon is about 1.5 grams, a heaped tablespoon about 2-2.5 grams, and a heaped teaspoon about 1 gram.
-
-## Notes
-
-- **Too light?** Brew with 6 grams or for 5-6 minutes before changing the blend.
-- **Left for a second round**: 250 grams white tea, 5 grams vanilla, about 28 milliliters ethanol, 70 grams linden, and 35 grams rose.
-- **Double batch (600 grams)**: 500 grams tea, 60 grams linden, 30 grams rose, 10 grams vanilla, 45 milliliters ethanol.
